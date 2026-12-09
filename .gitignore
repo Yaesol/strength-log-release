@@ -1,0 +1,5 @@
+strength-log-v1.json*
+*.backup-*
+*.backup
+.env
+.DS_Store
