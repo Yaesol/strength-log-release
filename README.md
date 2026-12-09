@@ -20,7 +20,12 @@
 각 링크를 열고 코드 전체를 복사하세요. Scriptable에서 +를 눌러 새 스크립트를 만들고 붙여넣은 뒤 이름을 표와 동일하게 지정하세요. Strength Log를 먼저 실행하여 빈 데이터베이스를 생성하세요. Log Sync는 기록 JSON을 복사한 후 실행합니다.
 
 ### 3. 단축어 및 홈 화면 설정
-[단축어 설치 가이드](Shortcuts-Setup.md)를 따라 Strength, Log Sync, 로그 기록 단축어를 구성하세요. 홈 화면 아이콘과 Siri는 선택 사항이며 Scriptable에서 직접 실행해도 됩니다. iCloud 원터치 설치 링크는 준비 중이며 현재는 수동 설정으로 동일한 동작을 구성할 수 있습니다.
+[단축어 설치 가이드](Shortcuts-Setup.md)를 따라 Strength, Log Sync, 로그 기록 단축어를 구성하세요. 홈 화면 아이콘과 Siri는 선택 사항이며 Scriptable에서 직접 실행해도 됩니다. 아래 iCloud 링크를 아이폰에서 열어 단축어를 추가하세요. 연결된 Scriptable 스크립트를 확인하고 홈 화면에 추가하세요. Siri 로그 기록은 아직 수동 설정입니다.
+
+| 단축어 설치 | 연결 스크립트 |
+|---|---|
+| [Strength 설치](https://www.icloud.com/shortcuts/2933f7b40002419aace9b0b2e7ae1d63) | Strength Log |
+| [Log Sync 설치](https://www.icloud.com/shortcuts/d55b348e63cc456286df9d7b4e411130) | Log Sync |
 
 ### 4. ChatGPT 설정
 [ChatGPT 초기 설정 프롬프트](ChatGPT-Prompt.md)의 본문을 새 ChatGPT 대화에 복사하세요. 본인의 운동 목표와 기록을 전달하고 생성된 JSON만 복사한 후 Log Sync를 실행하여 저장을 확인하세요.
