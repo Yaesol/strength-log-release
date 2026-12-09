@@ -3,7 +3,12 @@
 먼저 README의 두 Scriptable 스크립트를 설치하고 Strength Log를 실행하세요.
 
 ## 공유 단축어
-iCloud 설치 링크는 준비 중입니다. 아래 수동 설정으로 먼저 사용할 수 있습니다.
+아래 링크를 아이폰에서 열어 단축어를 추가하세요. 연결된 스크립트를 확인하세요. Siri 로그 기록은 수동 설정입니다.
+
+| 단축어 설치 | 연결 스크립트 |
+|---|---|
+| [Strength 설치](https://www.icloud.com/shortcuts/2933f7b40002419aace9b0b2e7ae1d63) | Strength Log |
+| [Log Sync 설치](https://www.icloud.com/shortcuts/d55b348e63cc456286df9d7b4e411130) | Log Sync |
 
 | 단축어 이름 | 연결할 스크립트 | 용도 |
 |---|---|---|
@@ -20,7 +25,7 @@ iCloud 설치 링크는 준비 중입니다. 아래 수동 설정으로 먼저 �
 ## 홈 화면에 추가
 Strength와 Log Sync 각각의 단축어 편집 화면에서 세부사항 또는 이름 메뉴를 열고 홈 화면에 추가를 선택합니다. 표시 이름을 지정하고 추가합니다. 아이콘은 원하는 색상 또는 사진을 선택할 수 있습니다. 원본 사용자와 동일한 사용자 지정 아이콘 이미지는 아직 제공되지 않습니다.
 
-## iCloud 링크가 제공되면
+## iCloud 링크로 설치할 때
 링크를 아이폰에서 열고 단축어 추가를 누릅니다. 각 Run Script 동작이 위 표의 스크립트를 가리키는지 확인하고 필요하면 다시 지정합니다. 홈 화면 추가는 각 기기에서 별도로 진행합니다.
 
 Apple 공식 안내: [단축어 공유](https://support.apple.com/en-gb/guide/shortcuts/apdf01f8c054/ios), [홈 화면 추가](https://support.apple.com/en-mide/guide/shortcuts/apd735880972/ios).
